@@ -2,10 +2,10 @@ import Foundation
 import Ignite
 
 struct Home: StaticPage {
-    var title = "Home"
+    var title = "The Nondependent"
 
     var body: some HTML {
-        Text("Hello world!")
+        Text("Coming Soon")
             .font(.title1)
     }
 }

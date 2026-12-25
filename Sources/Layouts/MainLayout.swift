@@ -10,7 +10,7 @@ struct MainLayout: Layout {
         Body {
 			Include("gtm_body.js")
             content
-            IgniteFooter()
+//            IgniteFooter()
         }
     }
 }
